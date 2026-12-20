@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.3b",
-  "url": "https://github.com/DeadEyeZJhin/chimera-lite-releases/releases/download/v0.3b/ChimeraLite-0.3b.apk",
-  "notes": "• Rhythm can start by itself: switch on \"Start by itself\" in its settings and cut the game's pause button once. It plays when the song starts, stops when it is over, when a menu opens, or after 30 seconds with nothing to tap\n• Fixed: the camera could flick a little when you pressed the same button twice very fast while looking around\n• New button: Rhythm. It watches the lanes of a rhythm game and taps, holds, follows curved holds and swipes up, left and right for you\n• Rhythm needs no mouse and no keyboard: a round Play / Pause button at the top left of the game starts and stops it. Drag it where you like\n• Rhythm has ready starts for games with 7 lanes and for piano tiles, and steps 1 to 7 to set up any other game\n• Use Rhythm only where you play alone. In multiplayer or ranked, auto-play can get your account banned\n• Colour wheel: pick any colour, for Rhythm and Visual\n• Colour picker: take a colour right out of the game\n• Freeze: stop the picture while you cut or pick, so you can take things that move\n• Lite fits a phone held sideways: the bar is at the side and your games are in columns\n• Add game opens fast, with games at the top and every app's icon\n• The floating button stays in its place when the screen turns"
+  "versionCode": 10,
+  "versionName": "0.1",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.1/ChimeraLite-0.1.apk",
+  "notes": "• The mouse wheel scrolls like a finger while the mouse is out: in games, menus, Lite itself and the panels over your game\n• In Play the wheel only does what you set it to, like switching weapons\n• Recoil control: click the preset's name for the list of all your guns, double click to rename\n• The log no longer fills up when you switch guns with the wheel\n• The log shows when the camera jumps or the wheel stops, so problems are easier to find\n• Check for updates looks at our new page"
 }
