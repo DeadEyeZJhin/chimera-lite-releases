@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.1/ChimeraLite-0.1.apk",
-  "notes": "• The mouse wheel scrolls like a finger while the mouse is out: in games, menus, Lite itself and the panels over your game\n• In Play the wheel only does what you set it to, like switching weapons\n• Recoil control: click the preset's name for the list of all your guns, double click to rename\n• The log no longer fills up when you switch guns with the wheel\n• The log shows when the camera jumps or the wheel stops, so problems are easier to find\n• Check for updates looks at our new page"
+  "versionCode": 0,
+  "versionName": "paused",
+  "url": "",
+  "notes": ""
 }
